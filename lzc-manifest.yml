@@ -7,8 +7,8 @@ application:
       backend: http://paperless-ai.cloud.lazycat.app.paperless-ai.lzcapp:3000/
 services:
   paperless-ai:
-    # upstream: clusterzx/paperless-ai:4.13.2
-    image: registry.lazycat.cloud/czyt/clusterzx/paperless-ai:be4c154d71241f9d
+    # upstream: clusterzx/paperless-ai:4.13.3
+    image: registry.lazycat.cloud/czyt/clusterzx/paperless-ai:b85a945b36338b27
     binds:
       - /lzcapp/var/data:/app/data
     environment:
